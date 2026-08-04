@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug ExportCsvFromMdbFile",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/ExportCsvFromMdbFile",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}

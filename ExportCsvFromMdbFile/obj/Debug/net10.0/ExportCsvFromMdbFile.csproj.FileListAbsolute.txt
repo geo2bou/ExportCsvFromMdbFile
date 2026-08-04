@@ -1,0 +1,14 @@
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile.deps.json
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile.runtimeconfig.json
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile.dll
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/bin/Debug/net10.0/ExportCsvFromMdbFile.pdb
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.GeneratedMSBuildEditorConfig.editorconfig
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.AssemblyInfoInputs.cache
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.AssemblyInfo.cs
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.csproj.CoreCompileInputs.cache
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.dll
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/refint/ExportCsvFromMdbFile.dll
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.pdb
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ExportCsvFromMdbFile.genruntimeconfig.cache
+/Users/georgebourazanis/Projects/ExportCsvFromMdbFile/ExportCsvFromMdbFile/obj/Debug/net10.0/ref/ExportCsvFromMdbFile.dll
